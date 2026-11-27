@@ -21,6 +21,8 @@ Next: carry the same tax-base logic to other tax types, and wire the SiYuan know
 
 ## ⭐ Featured projects
 
+🔖 [**siyuan-plugin-citedb**](https://github.com/Paiyunshou/siyuan-plugin-citedb) — A SiYuan plugin: cites from a database into your notes and builds a reference / statute list at the end
+
 📡 [**tax-watch**](https://github.com/Paiyunshou/tax-watch) — A tax-policy watchdog: pulls STA / MOF / SAFE announcements twice a day, extracts document numbers, effective dates and business impact with an LLM, and sends a Feishu digest every morning
 
 📊 [**budget-sandbox-skill**](https://github.com/Paiyunshou/budget-sandbox-skill) — Turn a budget Excel into a draggable, interactive, numerically exact "budget sandbox" web page
