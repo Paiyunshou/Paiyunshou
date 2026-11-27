@@ -1,4 +1,4 @@
-# 你好，我是白云手（Paiyunshou）👋
+# 你好，我是π云手（Paiyunshou）👋
 
 **中文** · [English](README.en.md)
 
@@ -20,6 +20,8 @@
 ---
 
 ## ⭐ 精选项目
+
+🔖 [**siyuan-plugin-citedb**](https://github.com/Paiyunshou/siyuan-plugin-citedb)：思源笔记插件——从数据库给文章加引注，文末自动生成参考文献与法规法条
 
 📡 [**tax-watch**](https://github.com/Paiyunshou/tax-watch)：财税政策监管机器人——每 12 小时抓取税务总局 / 财政部 / 外汇局公告，自动提炼文号、生效日期和业务影响，每天早上推一份飞书日报
 
